@@ -1,7 +1,5 @@
-# 대전 이음
+# 대전 여행 챗봇 ‘대전 이음’
 
 ## 시연 영상
 
-[![대전 이음 시연 영상 썸네일](https://i.ytimg.com/vi/GA1S5qV6LnU/hqdefault.jpg)](https://youtu.be/GA1S5qV6LnU)
-
-[YouTube에서 영상 보기](https://youtu.be/GA1S5qV6LnU)
+https://github.com/user-attachments/assets/34a22521-5be0-4c25-a0b5-0b19402153dc
